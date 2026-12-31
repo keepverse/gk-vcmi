@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Keepverse.VcmiBridge</RootNamespace>
+    <AssemblyTitle>Keepverse VCMI Bridge</AssemblyTitle>
+    <Product>Keepverse.VcmiBridge</Product>
+    <Company>Keepverse</Company>
+    <Authors>Lê Tú Hào</Authors>
+    <Description>Keepverse VCMI bridge: same-origin /assets/vcmi proxy with a player-side disk cache in front of the VCMI fork asset-stream service.</Description>
+    <Copyright>Copyright (c) 2026 Lê Tú Hào</Copyright>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+    <Version>0.1.0</Version>
+    <InformationalVersion>0.1.0</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+</Project>
