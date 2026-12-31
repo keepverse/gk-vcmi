@@ -6,6 +6,7 @@ namespace Keepverse.VcmiBridge.Tests;
 // Cache placement is the bridge's whole persistence contract: player-owned
 // bytes on the player's machine, never shipped. These tests pin the env
 // precedence and the hashed file naming the proxy has always used.
+[Collection("environment")] // both suites set the process-wide cache variables
 public class AssetStreamProxyEndpointsTests : IDisposable
 {
     string? _cacheEnv;

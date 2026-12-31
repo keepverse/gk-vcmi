@@ -47,7 +47,13 @@ dotnet build src/Keepverse.VcmiBridge/Keepverse.VcmiBridge.csproj
 dotnet test tests/Keepverse.VcmiBridge.Tests/Keepverse.VcmiBridge.Tests.csproj
 ```
 
-Consumption: `gk-core`'s FusionRpg.Server references this project and calls
-`app.MapAssetStreamProxy()` (`using Keepverse.VcmiBridge;`). Clone gk-vcmi
-beside gk-core (`../gk-vcmi` relative to the gk-core repo root) so the
-project reference resolves.
+## Install (optional)
+
+`gk-core` does not reference this repository. FusionRpg.Server loads any bridge it finds in
+`bridges/` beside its exe, or in the directory `KEEPVERSE_BRIDGES` names:
+
+```bash
+dotnet publish src/Keepverse.VcmiBridge -c Release -o <server>/bridges/Keepverse.VcmiBridge
+```
+
+Without it the server runs the same and the web client keeps its placeholder art.
