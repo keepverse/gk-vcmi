@@ -1,2 +1,8 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Keepverse.VcmiBridge/Keepverse.VcmiBridge.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Keepverse.VcmiBridge.Tests/Keepverse.VcmiBridge.Tests.csproj" />
+  </Folder>
 </Solution>
