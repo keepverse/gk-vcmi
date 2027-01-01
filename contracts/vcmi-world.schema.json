@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "title": "Story Teller VCMI World Runtime API v1",
+  "limits": {
+    "maxBatchOps": 64,
+    "outboxCapacity": 512,
+    "idempotencyCapacity": 256,
+    "maxBodyBytes": 1048576,
+    "maxHeaderBytes": 16384,
+    "maxTileEditTiles": 512
+  },
+  "identity": {
+    "storyIdPattern": "^[A-Za-z0-9-]{1,64}$",
+    "instanceNamePrefix": "dss_",
+    "instanceNameFormat": "dss_<storyId>_<uid>",
+    "nativeObjectKeyPrefix": "vcmi:",
+    "legacyNumericPrefix": "vcmi:object:"
+  },
+  "operations": {
+    "spawn_object": {
+      "fields": ["op", "contentRef", "position", "owner", "count", "storyId"],
+      "required": ["op", "contentRef", "position"]
+    },
+    "remove_object": {
+      "fields": ["op", "objectKey"],
+      "required": ["op", "objectKey"]
+    },
+    "move_object": {
+      "fields": ["op", "objectKey", "position"],
+      "required": ["op", "objectKey", "position"]
+    },
+    "update_object": {
+      "fields": ["op", "objectKey", "owner", "army"],
+      "required": ["op", "objectKey"],
+      "armyEntryFields": ["creatureRef", "count"]
+    },
+    "grant_resources": {
+      "fields": ["op", "player", "resources"],
+      "required": ["op", "player", "resources"],
+      "resourceKeys": ["gold", "wood", "mercury", "ore", "sulfur", "crystal", "gems"]
+    },
+    "grant_units": {
+      "fields": ["op", "player", "army"],
+      "required": ["op", "player", "army"],
+      "armyEntryFields": ["creature", "count"]
+    },
+    "set_fog": {
+      "fields": ["op", "player", "tiles", "visibility"],
+      "required": ["op", "player", "tiles", "visibility"],
+      "visibilityValues": ["visible", "hidden"]
+    },
+    "set_hero_army": {
+      "fields": ["op", "objectKey", "army"],
+      "required": ["op", "objectKey", "army"],
+      "armyEntryFields": ["creatureRef", "count"]
+    },
+    "set_tile_terrain": {
+      "fields": ["op", "tiles", "terrain"],
+      "required": ["op", "tiles", "terrain"],
+      "terrainValues": ["dirt", "sand", "grass", "snow", "swamp", "rough", "subterranean", "lava", "water", "rock"]
+    },
+    "set_tile_road": {
+      "fields": ["op", "tiles", "road", "direction"],
+      "required": ["op", "tiles", "road"],
+      "roadValues": ["none", "dirt", "gravel", "cobblestone"]
+    },
+    "set_tile_river": {
+      "fields": ["op", "tiles", "river", "direction"],
+      "required": ["op", "tiles", "river"],
+      "riverValues": ["none", "water", "ice", "mud", "lava"]
+    },
+    "set_tile_flags": {
+      "fields": ["op", "tiles", "terrainView", "terrainRotation", "riverRotation", "roadRotation", "coastal", "favorableWinds"],
+      "required": ["op", "tiles"],
+      "terrainViewValues": [0, 255],
+      "rotationValues": [0, 1, 2, 3]
+    },
+    "spawn_hero": {
+      "fields": ["op", "player", "heroType", "position", "army"],
+      "required": ["op", "player"],
+      "armyEntryFields": ["creatureRef", "count"]
+    },
+    "respawn_hero": {
+      "fields": ["op", "player", "heroType", "position", "army"],
+      "required": ["op", "player"],
+      "armyEntryFields": ["creatureRef", "count"]
+    }
+  },
+  "request": {
+    "fields": ["requestId", "protocolVersion", "expectedRevision", "ops"],
+    "required": ["requestId", "protocolVersion", "ops"]
+  },
+  "resultStatuses": ["committed", "replayed", "refused"],
+  "refusalCodes": [
+    "invalid_request",
+    "invalid_field",
+    "invalid_amount",
+    "invalid_player",
+    "unsupported_operation",
+    "unknown_content",
+    "content_mismatch",
+    "unknown_object",
+    "invalid_position",
+    "occupied",
+    "forbidden_object",
+    "world_busy",
+    "revision_conflict",
+    "idempotency_conflict",
+    "legacy_object_ref_unsupported"
+  ],
+  "errorCodes": [
+    "invalid_json",
+    "unauthorized",
+    "forbidden_scope",
+    "method_not_allowed",
+    "not_ready",
+    "not_managed",
+    "protocol_mismatch",
+    "resync_required",
+    "content_mismatch",
+    "payload_too_large",
+    "unsupported_media_type",
+    "apply_failed",
+    "internal_error",
+    "not_found"
+  ],
+  "events": [
+    "object.spawned",
+    "object.removed",
+    "object.moved",
+    "object.updated",
+    "army.changed",
+    "resources.changed",
+    "owner.changed",
+    "fog.changed",
+    "battle.started",
+    "battle.ended",
+    "interaction.opened",
+    "interaction.answered",
+    "hero.recruited",
+    "tile.changed"
+  ],
+  "idempotency": {
+    "fingerprintInput": "{protocolVersion, ops}",
+    "excludes": ["requestId", "expectedRevision"],
+    "algorithm": "fnv1a64 over compact JSON",
+    "persistence": "session-memory-only"
+  },
+  "rpgProjection": {
+    "schemaVersion": 1,
+    "protocolVersion": 1,
+    "mode": "read-only-explicit-projection",
+    "autoMirror": false,
+    "owners": {
+      "vcmi": ["map", "objects", "heroes", "towns", "fog", "turn/day", "mapResources", "mapArmies"],
+      "rpg": ["character", "party", "inventory", "currency", "xp", "quests", "zoneState"],
+      "bridge": ["projection-only"]
+    },
+    "heroLink": {
+      "key": "vcmiHeroObjectKey",
+      "target": "rpgCharacterId",
+      "storage": "bridge projection session map only; not serialized into VCMI saves or RPG canonical",
+      "statuses": ["linked", "unlinked"]
+    },
+    "writes": {
+      "vcmi": "Action Gateway typed ops -> VCMI World API",
+      "rpg": "rpg-engine / Data Engine only"
+    },
+    "fields": ["schemaVersion", "protocolVersion", "mode", "owners", "scope", "vcmi", "rpg", "heroLink", "contracts"]
+  }
+}

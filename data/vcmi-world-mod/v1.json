@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "modId": "dss-world",
+  "name": "Dynamic Story Studio World",
+  "version": "0.1.0",
+  "creatures": [
+    {
+      "contentRef": "dss:creature:field_critter",
+      "identifier": "dssCritter",
+      "name": { "singular": "Field Critter", "plural": "Field Critters" },
+      "level": 1,
+      "hitPoints": 18,
+      "attack": 8,
+      "defense": 8,
+      "speed": 5,
+      "damage": { "min": 2, "max": 4 },
+      "cost": { "gold": 40 },
+      "fightValue": 80,
+      "aiValue": 80,
+      "fallbackAsset": "CPKMAN.DEF",
+      "fallbackMapAsset": "AVWmon1",
+      "fallbackMapMask": ["VV", "VA"]
+    }
+  ],
+  "monsters": [
+    {
+      "contentRef": "dss:monster:field_critter",
+      "creatureRef": "dss:creature:field_critter"
+    }
+  ],
+  "objects": [
+    {
+      "contentRef": "dss:object:waystone",
+      "name": "Waystone",
+      "mapObjectId": 6,
+      "subTypeId": 0,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:tome-of-earth",
+      "name": "Tome of Earth",
+      "mapObjectId": 5,
+      "subTypeId": 89,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:tome-of-water",
+      "name": "Tome of Water",
+      "mapObjectId": 5,
+      "subTypeId": 88,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:spell-scroll",
+      "name": "Spell Scroll",
+      "mapObjectId": 5,
+      "subTypeId": 1,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:spellbook",
+      "name": "Spellbook",
+      "mapObjectId": 5,
+      "subTypeId": 0,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:tome-of-fire",
+      "name": "Tome of Fire",
+      "mapObjectId": 5,
+      "subTypeId": 86,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:tome-of-air",
+      "name": "Tome of Air",
+      "mapObjectId": 5,
+      "subTypeId": 87,
+      "rpgItem": true,
+      "license": "base-game-reference"
+    },
+    {
+      "contentRef": "dss:object:hero-tome-of-fire",
+      "name": "Tome of Fire (Hero)",
+      "mapObjectId": 5,
+      "subTypeId": 86,
+      "license": "base-game-reference"
+    }
+  ]
+}

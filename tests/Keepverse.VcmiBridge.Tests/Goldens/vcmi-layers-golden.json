@@ -1,0 +1,2278 @@
+{
+  "snap1": {
+    "mapRef": "Maps/X",
+    "revision": 4,
+    "heroes": [
+      {
+        "objectKey": "h1",
+        "position": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    ],
+    "tiles": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 0,
+        "terrain": "water"
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "z": 0,
+        "terrain": "sand"
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "z": 0,
+        "terrain": "lava"
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 0,
+        "terrain": "rough"
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 0,
+        "terrain": "rock"
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "z": 0,
+        "terrain": "subterranean"
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "z": 0,
+        "terrain": "swamp"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 0,
+        "terrain": "grass",
+        "blocked": true
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "z": 1,
+        "terrain": "grass"
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "z": 0,
+        "terrain": "unknown"
+      }
+    ]
+  },
+  "snap2": {
+    "mapId": "Maps/Y",
+    "tiles": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 0,
+        "terrain": "Grass "
+      },
+      null
+    ],
+    "heroes": []
+  },
+  "snapLoose": {
+    "mapRef": "Maps/Z",
+    "revision": "7",
+    "heroes": [
+      {
+        "position": {
+          "x": 10,
+          "y": 20,
+          "z": 0
+        }
+      }
+    ],
+    "objects": [
+      {
+        "objectKey": "o1",
+        "position": {
+          "x": 11,
+          "y": 20,
+          "z": 0
+        },
+        "storyId": "keepverse-marked-loot"
+      }
+    ],
+    "tiles": [
+      {
+        "x": 10,
+        "y": 20,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 10,
+        "y": 19,
+        "z": 0,
+        "terrain": "water"
+      },
+      {
+        "x": 9,
+        "y": 20,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 10,
+        "y": 21,
+        "z": 0,
+        "terrain": "sand"
+      }
+    ]
+  },
+  "lootSnap": {
+    "heroes": [
+      {
+        "position": {
+          "x": 2,
+          "y": 2,
+          "z": 0
+        }
+      }
+    ],
+    "objects": [
+      {
+        "position": {
+          "x": 1,
+          "y": 2,
+          "z": 0
+        }
+      }
+    ],
+    "tiles": [
+      {
+        "x": 2,
+        "y": 2,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "z": 0,
+        "terrain": "water"
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "z": 0,
+        "terrain": "grass",
+        "blocked": true
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "z": 0,
+        "terrain": "rock"
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 0,
+        "terrain": "grass"
+      }
+    ]
+  },
+  "lootSnapNoFree": {
+    "heroes": [
+      {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "objects": [],
+    "tiles": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "terrain": "grass"
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 0,
+        "terrain": "water"
+      }
+    ]
+  },
+  "lootSnapBadHero": {
+    "heroes": [
+      {
+        "position": {
+          "x": 0.5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "tiles": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "terrain": "grass"
+      }
+    ]
+  },
+  "terrainTags": [
+    {
+      "terrain": "grass",
+      "tags": []
+    },
+    {
+      "terrain": " Water ",
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "terrain": "lava",
+      "tags": [
+        "volcanic"
+      ]
+    },
+    {
+      "terrain": "ROUGH",
+      "tags": [
+        "mountain"
+      ]
+    },
+    {
+      "terrain": "unknown",
+      "tags": []
+    },
+    {
+      "terrain": "sand",
+      "tags": [
+        "desert"
+      ]
+    },
+    {
+      "terrain": null,
+      "tags": []
+    },
+    {
+      "terrain": 5,
+      "tags": []
+    }
+  ],
+  "seeds": [
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "level": 0,
+      "seed": 4278078889
+    },
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "level": 2,
+      "seed": 4278079151
+    },
+    {
+      "snap": {
+        "mapId": "Maps/Y",
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "Grass "
+          },
+          null
+        ],
+        "heroes": []
+      },
+      "level": 0,
+      "seed": 4261301270
+    },
+    {
+      "snap": null,
+      "level": 0,
+      "seed": 4050355845
+    }
+  ],
+  "bands": [
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "tile": {
+        "x": 1,
+        "y": 0,
+        "z": 0,
+        "terrain": "water"
+      },
+      "band": "ordinary"
+    },
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "tile": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "terrain": "grass"
+      },
+      "band": "thin"
+    },
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "tile": null,
+      "band": null
+    },
+    {
+      "snap": {
+        "mapId": "Maps/Y",
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "Grass "
+          },
+          null
+        ],
+        "heroes": []
+      },
+      "tile": {
+        "x": 1,
+        "y": 2,
+        "z": 0,
+        "terrain": "Grass "
+      },
+      "band": "thin"
+    },
+    {
+      "snap": {
+        "mapId": "Maps/Y",
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "Grass "
+          },
+          null
+        ],
+        "heroes": []
+      },
+      "tile": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "band": "rich"
+    }
+  ],
+  "heroBands": [
+    {
+      "snap": {
+        "mapRef": "Maps/X",
+        "revision": 4,
+        "heroes": [
+          {
+            "objectKey": "h1",
+            "position": {
+              "x": 1,
+              "y": 1,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "terrain": "sand"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "terrain": "lava"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "terrain": "rough"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "subterranean"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "terrain": "swamp"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "unknown"
+          }
+        ]
+      },
+      "band": "ordinary"
+    },
+    {
+      "snap": {
+        "mapId": "Maps/Y",
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "Grass "
+          },
+          null
+        ],
+        "heroes": []
+      },
+      "band": null
+    },
+    {
+      "snap": {
+        "heroes": [
+          {
+            "position": {
+              "x": 9,
+              "y": 9,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": []
+      },
+      "band": null
+    }
+  ],
+  "frames": [
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": null,
+        "stock": null,
+        "capacity": null,
+        "maxCells": 8192
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 0,
+          "visibleH": 0
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "band": "blessed"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "band": "barren"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "band": "ordinary"
+          }
+        ],
+        "heroTile": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": {
+          "level": 0,
+          "visibleX": 1,
+          "visibleY": 0,
+          "visibleW": 2,
+          "visibleH": 2
+        },
+        "stock": null,
+        "capacity": null
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 0,
+          "visibleX": 1,
+          "visibleY": 0,
+          "visibleW": 2,
+          "visibleH": 2
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "band": "ordinary"
+          }
+        ],
+        "heroTile": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 4,
+          "visibleH": 3
+        },
+        "stock": 5,
+        "capacity": 10
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 4,
+          "visibleH": 3
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "band": "barren"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "band": "rich"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "band": "barren"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "band": "thin"
+          }
+        ],
+        "heroTile": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 4,
+          "visibleH": 3
+        },
+        "stock": 0,
+        "capacity": 10
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 4,
+          "visibleH": 3
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "band": "absent"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "band": "absent"
+          }
+        ],
+        "heroTile": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": {
+          "level": 0
+        },
+        "maxCells": 3
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 0,
+          "visibleH": 0
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "band": "ordinary"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "band": "absent"
+          }
+        ],
+        "heroTile": {
+          "x": 1,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapRef": "Maps/X",
+          "revision": 4,
+          "heroes": [
+            {
+              "objectKey": "h1",
+              "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+              }
+            }
+          ],
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0,
+              "terrain": "water"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": 0,
+              "terrain": "sand"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "z": 0,
+              "terrain": "lava"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "terrain": "rough"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "z": 0,
+              "terrain": "rock"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "z": 0,
+              "terrain": "subterranean"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "z": 0,
+              "terrain": "swamp"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass"
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "grass",
+              "blocked": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "z": 1,
+              "terrain": "grass"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "z": 0,
+              "terrain": "unknown"
+            }
+          ]
+        },
+        "geometry": {
+          "level": 1
+        },
+        "stock": 8,
+        "capacity": 10
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 4,
+        "viewport": {
+          "level": 1,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 0,
+          "visibleH": 0
+        },
+        "width": 4,
+        "height": 3,
+        "cells": [
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "band": "thin"
+          }
+        ],
+        "heroTile": null
+      }
+    },
+    {
+      "input": {
+        "snapshot": {
+          "mapId": "Maps/Y",
+          "tiles": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "z": 0,
+              "terrain": "Grass "
+            },
+            null
+          ],
+          "heroes": []
+        },
+        "geometry": {
+          "level": 0
+        },
+        "stock": "2",
+        "capacity": "10"
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 0,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 0,
+          "visibleH": 0
+        },
+        "width": 2,
+        "height": 3,
+        "cells": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "band": "thin"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "band": "absent"
+          }
+        ],
+        "heroTile": null
+      }
+    },
+    {
+      "input": {
+        "snapshot": null,
+        "geometry": null
+      },
+      "result": {
+        "layerId": "qi",
+        "revision": 0,
+        "viewport": {
+          "level": 0,
+          "visibleX": 0,
+          "visibleY": 0,
+          "visibleW": 0,
+          "visibleH": 0
+        },
+        "width": 0,
+        "height": 0,
+        "cells": [],
+        "heroTile": null
+      }
+    }
+  ],
+  "loot": [
+    {
+      "snapshot": {
+        "heroes": [
+          {
+            "position": {
+              "x": 2,
+              "y": 2,
+              "z": 0
+            }
+          }
+        ],
+        "objects": [
+          {
+            "position": {
+              "x": 1,
+              "y": 2,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 2,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "grass"
+          }
+        ]
+      },
+      "tile": {
+        "x": 1,
+        "y": 1,
+        "z": 0,
+        "dist": 2
+      }
+    },
+    {
+      "snapshot": {
+        "heroes": [
+          {
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "objects": [],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "terrain": "water"
+          }
+        ]
+      },
+      "tile": null
+    },
+    {
+      "snapshot": {
+        "heroes": [
+          {
+            "position": {
+              "x": 0.5,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "terrain": "grass"
+          }
+        ]
+      },
+      "tile": null
+    }
+  ],
+  "lootHas": [
+    {
+      "snapshot": {
+        "heroes": [
+          {
+            "position": {
+              "x": 2,
+              "y": 2,
+              "z": 0
+            }
+          }
+        ],
+        "objects": [
+          {
+            "position": {
+              "x": 1,
+              "y": 2,
+              "z": 0
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "x": 2,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 0,
+            "terrain": "water"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "terrain": "grass",
+            "blocked": true
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 0,
+            "terrain": "rock"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "z": 0,
+            "terrain": "grass"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "terrain": "grass"
+          }
+        ]
+      },
+      "has": false
+    },
+    {
+      "snapshot": {
+        "objects": [
+          {
+            "rpgItem": true
+          }
+        ]
+      },
+      "has": true
+    },
+    {
+      "snapshot": {
+        "objects": [
+          {
+            "storyId": "keepverse-marked-loot"
+          }
+        ]
+      },
+      "has": true
+    },
+    {
+      "snapshot": {
+        "objects": [
+          {
+            "objectKey": "keepverse-marked-loot"
+          }
+        ]
+      },
+      "has": true
+    },
+    {
+      "snapshot": {
+        "objects": [
+          {
+            "storyId": "other"
+          }
+        ]
+      },
+      "has": false
+    },
+    {
+      "snapshot": null,
+      "has": false
+    }
+  ]
+}

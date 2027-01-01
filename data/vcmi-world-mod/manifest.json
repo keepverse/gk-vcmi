@@ -1,0 +1,11 @@
+{
+  "schema": "keepverse.vcmi-bridge.artifact.v1",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/vcmi-world-mod",
+  "license": "AGPL-3.0-only (Story Teller bridge contract/data; redistributed in gk-vcmi)",
+  "files": {
+    "v1.json": {
+      "bytes": 2323,
+      "sha256": "9fde55a53dee75b222a95ccd62f14b38324b57122462b03d2d50eae03a571288"
+    }
+  }
+}
