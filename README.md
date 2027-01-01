@@ -57,3 +57,7 @@ dotnet publish src/Keepverse.VcmiBridge -c Release -o <server>/bridges/Keepverse
 ```
 
 Without it the server runs the same and the web client keeps its placeholder art.
+
+## Contributing
+
+Issues and pull requests are welcome: [contributing guide](https://github.com/keepverse/gestatome-workspace/blob/main/CONTRIBUTING.md).
