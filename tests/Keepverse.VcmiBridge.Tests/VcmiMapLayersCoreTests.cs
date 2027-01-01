@@ -60,4 +60,22 @@ public class VcmiMapLayersCoreTests
             Assert.Equal(c!["has"]!.GetValue<bool>(), VcmiMarkedLootCore.SnapshotHasMarkedLoot(O(c["snapshot"])));
         Assert.Equal("dss:object:tome-of-earth", VcmiMarkedLootCore.KeepverseMarkedLootContentRef);
     }
+    [Fact]
+    public void Qi_layer_manifest_catalog_and_six_band_legend_match_bridge_contract()
+    {
+        var manifest = VcmiMapLayersCore.QiLayerManifest;
+        Assert.Equal("qi", manifest["id"]!.GetValue<string>());
+        Assert.Equal(1, manifest["version"]!.GetValue<int>());
+        Assert.Equal("cultivation", manifest["ownerSystem"]!.GetValue<string>());
+        Assert.Equal("qi-field", manifest["sourceId"]!.GetValue<string>());
+        Assert.Equal("bands", manifest["render"]!.GetValue<string>());
+        Assert.True(manifest["defaultVisible"]!.GetValue<bool>());
+        var legendBands = manifest["legend"]!.AsArray().Select(n => n!["band"]!.GetValue<string>()).ToArray();
+        Assert.Equal(new[] { "absent", "barren", "thin", "ordinary", "rich", "blessed" }, legendBands);
+        Assert.All(manifest["legend"]!.AsArray(), n => Assert.StartsWith("qi.density.", n!["labelKey"]!.GetValue<string>()));
+        var catalog = VcmiMapLayersCore.MapLayerCatalog;
+        Assert.Single(catalog);
+        Assert.True(JsonNode.DeepEquals(manifest, catalog[0]));
+    }
+
 }
