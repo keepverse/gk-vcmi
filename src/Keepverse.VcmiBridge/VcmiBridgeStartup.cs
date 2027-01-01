@@ -36,6 +36,10 @@ public sealed class VcmiBridgeStartup : IHostingStartup
             services.AddSingleton(sp => new VcmiWorldProjectionCore(
                 sp.GetRequiredService<VcmiWorldClient>(),
                 Environment.GetEnvironmentVariable("STORY_TELLER_WORLD_MANIFEST_DIGEST")));
+            services.AddSingleton<IVcmiWorldProjectionPort>(sp =>
+                new VcmiWorldProjectionAdapter(sp.GetRequiredService<VcmiWorldProjectionCore>()));
+            services.AddSingleton<IVcmiWorldGatewayPort>(sp =>
+                new VcmiActionGatewayPort(sp.GetService<ActionGatewayPort>(), sp.GetRequiredService<GameFlowStore>()));
         });
     }
 
