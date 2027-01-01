@@ -1,0 +1,43 @@
+{
+  "fnv": [
+    {
+      "text": "",
+      "hex": "14650fb0739d0383",
+      "digest": "fnv1a64:14650fb0739d0383"
+    },
+    {
+      "text": "hello",
+      "hex": "005a0d15131ec7a1",
+      "digest": "fnv1a64:005a0d15131ec7a1"
+    },
+    {
+      "text": "dss-world:test",
+      "hex": "c2ba3e636773a7e0",
+      "digest": "fnv1a64:c2ba3e636773a7e0"
+    },
+    {
+      "text": "Tiếng Việt 🚀",
+      "hex": "b960bad8dd62dc5e",
+      "digest": "fnv1a64:b960bad8dd62dc5e"
+    },
+    {
+      "text": "line1\nline2",
+      "hex": "0e495d1e911c7b1a",
+      "digest": "fnv1a64:0e495d1e911c7b1a"
+    }
+  ],
+  "sidecars": [
+    {
+      "path": "Mods/dss-world/storyteller-manifest.json",
+      "sidecar": "Mods/dss-world/storyteller-manifest.digest"
+    },
+    {
+      "path": "x/STORYTELLER-MANIFEST.JSON",
+      "sidecar": "x/storyteller-manifest.digest"
+    },
+    {
+      "path": "a/b/manifest.json",
+      "sidecar": "a/b/manifest.json.digest"
+    }
+  ]
+}
