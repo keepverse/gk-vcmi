@@ -21,6 +21,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\..\gk-core\src\FusionRpg.Contracts\FusionRpg.Contracts.csproj" />
     <ProjectReference Include="..\..\..\gk-core\src\FusionRpg.Core\FusionRpg.Core.csproj" />
+    <ProjectReference Include="..\..\..\gk-core\src\FusionRpg.Data\FusionRpg.Data.csproj" />
   </ItemGroup>
 
 </Project>
